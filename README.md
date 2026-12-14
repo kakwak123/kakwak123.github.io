@@ -9,3 +9,5 @@ Live at https://kakwak123.github.io/ — a single static page (`index.html`, `st
 - No phone number or street address on the page by design.
 
 To preview locally: `python -m http.server` in this folder, then open http://localhost:8000.
+
+The résumé PDF is a public build of ResumeBuilderSender/resume-src/resume.yaml with the phone number and referees removed.
