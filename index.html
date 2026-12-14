@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-12-15b">
+  <link rel="stylesheet" href="styles.css?v=2026-12-15c">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"John Minseok Kim","jobTitle":"Lead Platform Engineer","worksFor":{"@type":"Organization","name":"NAB"},"alumniOf":"University of Melbourne","address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressCountry":"AU"},"url":"https://kakwak123.github.io/","sameAs":["https://www.linkedin.com/in/john-minseok-kim-2000","https://github.com/kakwak123"]}
   </script>
@@ -35,7 +35,7 @@
         <span class="sr">Menu</span><span class="menu-bars" aria-hidden="true"></span>
       </button>
       <nav id="menu" class="menu" aria-label="Main">
-        <a href="#work">Work</a>
+        <a href="#work">NAB</a>
         <a href="#apps">Apps</a>
         <a href="#skills">Toolkit</a>
         <a href="#education">Education</a>
@@ -50,9 +50,9 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy enter">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>NAB · Melbourne</p>
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>NAB Payment Gateway · Melbourne</p>
           <h1 id="hero-title">Lead Platform Engineer.</h1>
-          <p class="lede">I build cloud platforms for payments.</p>
+          <p class="lede">Six years at NAB. Now I lead the platform team behind its new payment gateway.</p>
           <ul class="hero-tags" aria-label="Main tools">
             <li>AWS</li><li>Azure</li><li>Kubernetes</li><li>Terraform</li><li>CI/CD</li>
           </ul>
@@ -67,46 +67,120 @@
       </div>
     </section>
 
-    <!-- Numbers -->
-    <section class="numbers" aria-label="At a glance">
+    <!-- NAB Payment Gateway -->
+    <section class="gateway" id="work" aria-labelledby="gw-title">
       <div class="wrap">
-        <dl class="facts">
-          <div><dt>6+</dt><dd>years at NAB</dd></div>
-          <div><dt>8</dt><dd>engineers I lead</dd></div>
-          <div><dt>45+</dt><dd>teams use my CI/CD guide</dd></div>
-          <div><dt>0</dt><dd>certificate outages</dd></div>
+        <div class="gw-head">
+          <p class="gw-kicker"><img src="img/nab_logo.jpg" width="40" height="30" alt="NAB logo">Now · since January 2026</p>
+          <h2 id="gw-title">NAB Payment Gateway</h2>
+          <p class="gw-lede">A new card payment platform at PCI DSS Level&nbsp;1. My team of 8 builds everything it runs on.</p>
+        </div>
+
+        <figure class="gw-map" aria-label="What my team owns on the payment gateway">
+          <div class="gw-row">
+            <div class="gw-box gw-squad">
+              <span class="gw-label">Build squad</span>
+              <strong>40+ engineers</strong>
+              <span class="gw-sub">micro-frontends and payment services</span>
+            </div>
+          </div>
+          <div class="gw-wire" aria-hidden="true"><span></span></div>
+          <div class="gw-owned">
+            <span class="gw-owned-tag">My team owns this</span>
+            <div class="gw-box gw-bar">
+              <span class="gw-label">CI/CD</span>
+              <strong>Harness pipelines</strong>
+              <span class="gw-chips"><span>every micro-frontend</span><span>45+ teams use the guide</span></span>
+            </div>
+            <div class="gw-wire gw-wire-split" aria-hidden="true"><span></span><span></span></div>
+            <div class="gw-clouds">
+              <div class="gw-box gw-cloud">
+                <span class="gw-label">Primary · AWS landing zone</span>
+                <strong>PCI-segmented AWS</strong>
+                <span class="gw-chips"><span>EKS</span><span>VPC segmentation</span><span>IAM / IRSA</span><span>KMS</span><span>RDS PostgreSQL ×4</span><span>Route53</span><span>S3</span></span>
+              </div>
+              <div class="gw-box gw-cloud">
+                <span class="gw-label">Secondary · Azure landing zone</span>
+                <strong>Azure Protected Landing Zone</strong>
+                <span class="gw-chips"><span>AKS</span><span>Terraform Enterprise</span><span>SIT</span><span>PROD</span></span>
+              </div>
+            </div>
+            <div class="gw-wire gw-wire-merge" aria-hidden="true"><span></span><span></span></div>
+            <div class="gw-box gw-bar gw-found">
+              <span class="gw-label">Foundations</span>
+              <strong>Security, secrets and messaging</strong>
+              <span class="gw-chips"><span>HashiCorp Vault</span><span>CyberArk</span><span>Venafi</span><span>Artifactory</span><span>SonarQube</span><span>Snyk</span><span>Kafka · Avro</span></span>
+            </div>
+            <p class="gw-iac">100% Terraform</p>
+          </div>
+        </figure>
+
+        <dl class="gw-stats">
+          <div><dt>8</dt><dd>engineers in my team</dd></div>
+          <div><dt>40+</dt><dd>engineers unblocked by our landing zones</dd></div>
+          <div><dt>100%</dt><dd>infrastructure as code</dd></div>
+          <div><dt>45+</dt><dd>teams use my Harness guide</dd></div>
+          <div><dt>0</dt><dd>certificate outages across 7 service types</dd></div>
+          <div><dt>115+</dt><dd>page handbook for the squad</dd></div>
         </dl>
+
+        <ul class="gw-own">
+          <li>
+            <span class="gw-own-num">01</span>
+            <h3>Landing zones</h3>
+            <p>AWS and Azure, segmented for PCI, built in Terraform.</p>
+          </li>
+          <li>
+            <span class="gw-own-num">02</span>
+            <h3>Delivery</h3>
+            <p>Harness CI/CD for every micro-frontend.</p>
+          </li>
+          <li>
+            <span class="gw-own-num">03</span>
+            <h3>Security</h3>
+            <p>Vault, CyberArk, Venafi. Certificates renew themselves.</p>
+          </li>
+          <li>
+            <span class="gw-own-num">04</span>
+            <h3>Architecture</h3>
+            <p>Made the PCI landing zone case to the Chief Architect: 24 reasons, 42 blockers.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section class="section" id="work" aria-labelledby="work-title">
+    <!-- Six years at NAB -->
+    <section class="section" id="journey" aria-labelledby="journey-title">
       <div class="wrap">
-        <h2 id="work-title">Work</h2>
-        <ol class="roles">
-          <li class="role">
-            <p class="role-when"><span class="pill">Now</span>2026 –</p>
-            <div class="role-main">
-              <h3>Lead Platform Engineer <span class="role-org">NAB</span></h3>
-              <p>Platform team for a new card payment gateway.</p>
+        <h2 id="journey-title">Six years at NAB</h2>
+        <ol class="years">
+          <li class="year">
+            <span class="year-num">2020</span>
+            <div>
+              <h3>Intern</h3>
+              <p>Joined during my BSc. AWS, React and Spring Boot.</p>
             </div>
-            <ul class="tags"><li>EKS</li><li>Azure AKS</li><li>Terraform</li><li>Harness</li><li>Vault</li><li>PCI DSS</li></ul>
           </li>
-          <li class="role">
-            <p class="role-when">2024 – 2026</p>
-            <div class="role-main">
-              <h3>Senior Analyst Engineer <span class="role-org">NAB</span></h3>
-              <p>CI/CD, AWS and security for payment services.</p>
+          <li class="year">
+            <span class="year-num">2021</span>
+            <div>
+              <h3>Analyst Engineer</h3>
+              <p>Ran AWS workloads, cut cost with Graviton, 24x7 on-call.</p>
             </div>
-            <ul class="tags"><li>Jenkins</li><li>AWS</li><li>Snyk</li><li>OpenSearch</li><li>Helm</li></ul>
           </li>
-          <li class="role">
-            <p class="role-when">2020 – 2024</p>
-            <div class="role-main">
-              <h3>Analyst Engineer <span class="role-org">NAB</span></h3>
-              <p>Joined as an intern. AWS, cost savings, on-call.</p>
+          <li class="year">
+            <span class="year-num">2024</span>
+            <div>
+              <h3>Senior Analyst Engineer</h3>
+              <p>Gateway acquiring and settlements. Moved logging from Splunk to OpenSearch.</p>
             </div>
-            <ul class="tags"><li>ECS</li><li>Terraform</li><li>Ansible</li><li>React</li><li>Spring Boot</li></ul>
+          </li>
+          <li class="year year-now">
+            <span class="year-num">2026</span>
+            <div>
+              <h3>Lead Platform Engineer <span class="pill">Now</span></h3>
+              <p>Lead the platform team for the new payment gateway.</p>
+            </div>
           </li>
         </ol>
       </div>
@@ -222,6 +296,6 @@
     </section>
   </main>
 
-  <script src="script.js?v=2026-12-15b"></script>
+  <script src="script.js?v=2026-12-15c"></script>
 </body>
 </html>
