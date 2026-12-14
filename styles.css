@@ -182,6 +182,77 @@ h3 { font-size: clamp(22px, 2vw, 28px); font-weight: 600; letter-spacing: -.015e
   font: 500 14px/1 var(--mono); color: var(--ink-2);
 }
 
+/* ---------- NAB Payment Gateway ---------- */
+.gateway { background: var(--dark); color: #f4f2ea; padding: clamp(88px, 13vh, 144px) 0; }
+.gw-head { max-width: 900px; margin-bottom: clamp(48px, 8vh, 80px); }
+.gw-kicker { display: inline-flex; align-items: center; gap: 14px; font: 500 14px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: #e9a27f; margin-bottom: 22px; }
+.gw-kicker img { width: 40px; height: auto; border-radius: 6px; }
+.gateway h2 { font-size: clamp(56px, 8.4vw, 128px); line-height: .92; margin-bottom: 0; }
+.gw-lede { margin-top: 26px; font-size: clamp(21px, 2vw, 28px); line-height: 1.3; color: #cfcbbe; max-width: 34ch; }
+
+.gw-map { margin: 0 0 clamp(64px, 10vh, 112px); }
+.gw-row { display: flex; justify-content: center; }
+.gw-box {
+  display: flex; flex-direction: column; gap: 6px; padding: 22px 26px;
+  border: 1px solid #3a382f; border-radius: 16px; background: #1d1c16;
+}
+.gw-label { font: 500 12px/1.2 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: #8f8b7e; }
+.gw-box strong { font: 400 clamp(24px, 2.2vw, 32px)/1.1 var(--serif); font-weight: 400; color: #fff; }
+.gw-sub { font-size: 16px; color: #b9b5a8; }
+.gw-squad { min-width: min(100%, 420px); text-align: center; align-items: center; }
+.gw-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.gw-chips span { padding: 6px 11px; border-radius: 8px; background: #2a2820; border: 1px solid #3a382f; font: 500 13px/1 var(--mono); color: #e4e0d3; }
+
+.gw-wire { position: relative; height: 44px; display: flex; justify-content: center; }
+.gw-wire span { position: relative; width: 2px; height: 100%; background: #3a382f; overflow: hidden; }
+.gw-wire span::after {
+  content: ""; position: absolute; left: 0; top: -40%; width: 100%; height: 40%;
+  background: linear-gradient(to bottom, transparent, var(--accent), transparent);
+  animation: pulse-down 2.8s linear infinite;
+}
+.gw-wire-split, .gw-wire-merge { justify-content: space-around; }
+.gw-wire-split span:last-child::after, .gw-wire-merge span:last-child::after { animation-delay: 1.4s; }
+@keyframes pulse-down { to { top: 100%; } }
+
+.gw-owned { position: relative; padding: 40px clamp(16px, 2.4vw, 32px) 32px; border: 1.5px dashed var(--accent); border-radius: 24px; }
+.gw-owned-tag {
+  position: absolute; top: -14px; left: 28px; padding: 6px 12px; border-radius: 999px;
+  background: var(--accent); color: #fff; font: 500 13px/1 var(--mono); letter-spacing: .03em;
+}
+.gw-bar { align-items: flex-start; }
+.gw-clouds { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; }
+.gw-cloud:first-child { border-color: #5a3a28; background: linear-gradient(180deg, #2a1d15, #1d1c16); }
+.gw-iac {
+  position: absolute; right: 28px; bottom: -15px; padding: 6px 12px; border-radius: 999px;
+  background: #f4f2ea; color: var(--ink); font: 600 13px/1 var(--mono);
+}
+
+.gw-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 32px; margin-bottom: clamp(64px, 10vh, 112px); }
+.gw-stats > div { border-left: 2px solid var(--accent); padding-left: 22px; }
+.gw-stats dt { font: 400 clamp(60px, 7.2vw, 104px)/.9 var(--serif); letter-spacing: -.03em; }
+.gw-stats dd { margin-top: 12px; font-size: clamp(16px, 1.4vw, 19px); color: #b9b5a8; max-width: 22ch; }
+
+.gw-own { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.gw-own li {
+  display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 18px;
+  border: 1px solid #3a382f; background: #1d1c16; transition: border-color .2s var(--ease), transform .2s var(--ease);
+}
+.gw-own li:hover { border-color: var(--accent); transform: translateY(-2px); }
+.gw-own-num { font: 500 14px/1 var(--mono); color: #e9a27f; }
+.gw-own h3 { color: #fff; }
+.gw-own p { color: #b9b5a8; font-size: 17px; }
+
+/* ---------- Six years at NAB ---------- */
+.years { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: relative; }
+.years::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--line); }
+.year { position: relative; padding: 36px 28px 0 0; display: flex; flex-direction: column; gap: 16px; }
+.year::before { content: ""; position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid var(--ink); }
+.year-now::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 6px var(--accent-soft); }
+.year-num { font: 400 clamp(56px, 6vw, 88px)/.9 var(--serif); letter-spacing: -.03em; color: #c9c4b6; }
+.year-now .year-num { color: var(--accent); }
+.year p { margin-top: 8px; color: var(--muted); font-size: 17px; }
+.year h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+
 /* ---------- Phones ---------- */
 .phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
 .phone-card { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; text-align: center; }
@@ -326,6 +397,25 @@ a.mini:hover .mini-arrow { transform: translate(3px, -3px); color: var(--accent)
   .tools li { font-size: 13px; }
   .actions .btn { flex: 1 1 100%; }
   .head-row { flex-wrap: wrap; }
+}
+
+@media (max-width: 1100px) {
+  .gw-own { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .years { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
+  .years::before { display: none; }
+  .year { border-top: 2px solid var(--line); }
+}
+@media (max-width: 860px) {
+  .gw-clouds { grid-template-columns: 1fr; }
+  .gw-wire-split, .gw-wire-merge { justify-content: center; }
+  .gw-wire-split span:last-child, .gw-wire-merge span:last-child { display: none; }
+  .gw-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .gw-own, .years { grid-template-columns: 1fr; }
+  .gw-owned { padding: 36px 14px 30px; }
+  .gw-box { padding: 18px; }
+  .gw-stats { gap: 36px 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
