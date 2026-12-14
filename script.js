@@ -25,7 +25,7 @@
     });
   }
 
-  function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 8); }
+  function onScroll() { if (nav) nav.classList.toggle('scrolled', window.scrollY > 8); }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
