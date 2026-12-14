@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-12-15">
+  <link rel="stylesheet" href="styles.css?v=2026-12-15b">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"John Minseok Kim","jobTitle":"Lead Platform Engineer","worksFor":{"@type":"Organization","name":"NAB"},"alumniOf":"University of Melbourne","address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressCountry":"AU"},"url":"https://kakwak123.github.io/","sameAs":["https://www.linkedin.com/in/john-minseok-kim-2000","https://github.com/kakwak123"]}
   </script>
@@ -36,8 +36,8 @@
       </button>
       <nav id="menu" class="menu" aria-label="Main">
         <a href="#work">Work</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
+        <a href="#apps">Apps</a>
+        <a href="#skills">Toolkit</a>
         <a href="#education">Education</a>
         <a class="btn btn-small" href="mailto:kakwak123@gmail.com">Email me</a>
       </nav>
@@ -49,9 +49,12 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy enter">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Lead Platform Engineer · NAB · Melbourne</p>
-          <h1 id="hero-title">I build the cloud platform behind a new payment gateway at NAB.</h1>
-          <p class="lede">Six years of AWS, Azure, Kubernetes and Terraform where PCI DSS Level&nbsp;1 sets the rules. I lead the team of 8 engineers that owns the landing zones, CI/CD, observability and security tooling, from an empty account to production. On the side I'm finishing a Master of Engineering in AI at the University of Melbourne.</p>
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>NAB · Melbourne</p>
+          <h1 id="hero-title">Lead Platform Engineer.</h1>
+          <p class="lede">I build cloud platforms for payments.</p>
+          <ul class="hero-tags" aria-label="Main tools">
+            <li>AWS</li><li>Azure</li><li>Kubernetes</li><li>Terraform</li><li>CI/CD</li>
+          </ul>
           <div class="actions">
             <a class="btn" href="mailto:kakwak123@gmail.com">Email me</a>
             <a class="btn btn-ghost" href="#work">See my work <span aria-hidden="true">↓</span></a>
@@ -61,12 +64,16 @@
           <img src="img/john.jpg" width="640" height="640" alt="Portrait of John Minseok Kim">
         </figure>
       </div>
+    </section>
+
+    <!-- Numbers -->
+    <section class="numbers" aria-label="At a glance">
       <div class="wrap">
-        <dl class="facts enter enter-later">
-          <div><dt>6+ years</dt><dd>on NAB's cloud and payment platforms</dd></div>
-          <div><dt>8 engineers</dt><dd>in the platform team I lead</dd></div>
-          <div><dt>45+ teams</dt><dd>adopted my Harness CI/CD rollout guide</dd></div>
-          <div><dt>100%</dt><dd>of our infrastructure written in Terraform</dd></div>
+        <dl class="facts">
+          <div><dt>6+</dt><dd>years at NAB</dd></div>
+          <div><dt>8</dt><dd>engineers I lead</dd></div>
+          <div><dt>45+</dt><dd>teams use my CI/CD guide</dd></div>
+          <div><dt>0</dt><dd>certificate outages</dd></div>
         </dl>
       </div>
     </section>
@@ -74,216 +81,130 @@
     <!-- Experience -->
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="work-title">Six years on NAB's platforms, from intern to lead.</h2>
-        </div>
-
+        <h2 id="work-title">Work</h2>
         <ol class="roles">
           <li class="role">
-            <div class="role-when"><span class="pill">Now</span>Jan 2026 – present</div>
-            <div class="role-what">
-              <h3>Lead Platform Engineer</h3>
-              <p class="role-org"><img src="img/nab_logo.jpg" width="28" height="21" alt="" loading="lazy">NAB · Tech Foundations, payment gateway</p>
+            <p class="role-when"><span class="pill">Now</span>2026 –</p>
+            <div class="role-main">
+              <h3>Lead Platform Engineer <span class="role-org">NAB</span></h3>
+              <p>Platform team for a new card payment gateway.</p>
             </div>
-            <ul class="role-points">
-              <li>Lead 8 engineers who own infrastructure, CI/CD, observability and security tooling for a PCI DSS Level&nbsp;1 payment gateway.</li>
-              <li>Built the AWS landing zones (EKS, PCI-segmented VPCs, IAM/IRSA, KMS) that unblocked a 40-person build squad, plus a secondary Azure landing zone on AKS.</li>
-              <li>Rolled out Harness CI/CD across every micro-frontend; the guide went on to 45+ teams across the bank.</li>
-              <li>Zero certificate outages across 7 service types since automating the certificate lifecycle with Venafi and CertManager.</li>
-              <li>Wrote the case for a self-managed PCI landing zone and presented it to the Chief Architect.</li>
-            </ul>
+            <ul class="tags"><li>EKS</li><li>Azure AKS</li><li>Terraform</li><li>Harness</li><li>Vault</li><li>PCI DSS</li></ul>
           </li>
           <li class="role">
-            <div class="role-when">Apr 2024 – Jan 2026</div>
-            <div class="role-what">
-              <h3>Senior Analyst Engineer</h3>
-              <p class="role-org"><img src="img/nab_logo.jpg" width="28" height="21" alt="" loading="lazy">NAB · Gateway acquiring and settlements</p>
+            <p class="role-when">2024 – 2026</p>
+            <div class="role-main">
+              <h3>Senior Analyst Engineer <span class="role-org">NAB</span></h3>
+              <p>CI/CD, AWS and security for payment services.</p>
             </div>
-            <ul class="role-points">
-              <li>Ran CI/CD (Jenkins, Harness, GitHub) and AWS infrastructure across non-prod and prod with a focus on security, resilience and cost.</li>
-              <li>Owned patching and vulnerability work: Snyk, Qualys, Log4j, SBOM, certificates and Helm upgrades.</li>
-              <li>Led the Splunk to OpenSearch migration and tuned AppDynamics alerting.</li>
-            </ul>
+            <ul class="tags"><li>Jenkins</li><li>AWS</li><li>Snyk</li><li>OpenSearch</li><li>Helm</li></ul>
           </li>
           <li class="role">
-            <div class="role-when">Jan 2020 – Apr 2024</div>
-            <div class="role-what">
-              <h3>Analyst Engineer</h3>
-              <p class="role-org"><img src="img/nab_logo.jpg" width="28" height="21" alt="" loading="lazy">NAB · joined as an intern during my BSc</p>
+            <p class="role-when">2020 – 2024</p>
+            <div class="role-main">
+              <h3>Analyst Engineer <span class="role-org">NAB</span></h3>
+              <p>Joined as an intern. AWS, cost savings, on-call.</p>
             </div>
-            <ul class="role-points">
-              <li>Cut AWS cost with rightsizing, Graviton upgrades, clean-ups and Auto Scaling changes.</li>
-              <li>Ran workloads on ECS, EKS and RDS with Terraform, CloudFormation and Ansible, and took 24x7 production support.</li>
-              <li>Built full-stack tools in React, TypeScript and Spring Boot.</li>
-            </ul>
+            <ul class="tags"><li>ECS</li><li>Terraform</li><li>Ansible</li><li>React</li><li>Spring Boot</li></ul>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+    <!-- Apps -->
+    <section class="section section-alt" id="apps" aria-labelledby="apps-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="projects-title">What I build after hours.</h2>
-          <p class="section-note">Apps, models and a game. Most of my day job lives in NAB's private repositories, so these are the parts you can open.</p>
+        <div class="head-row">
+          <h2 id="apps-title">Apps I build</h2>
+          <a class="text-link" href="https://kakwak123.github.io/apps/">All apps <span aria-hidden="true">→</span></a>
         </div>
-
-        <ul class="cards">
-          <li><a class="card" href="https://kakwak123.github.io/apps/">
-            <span class="card-tag">Android</span>
-            <h3>Kakwak Apps</h3>
-            <p>One home for the Android apps I'm building: SingK, Fishing Bucket and Tile Floor Designer, with status, privacy and support pages.</p>
-            <span class="card-link">Open the app hub <span aria-hidden="true">→</span></span>
+        <ul class="phones">
+          <li><a class="phone-card" href="https://kakwak123.github.io/apps/">
+            <span class="phone"><img src="img/work/fishing.webp" width="600" height="1298" alt="Fishing Bucket screen showing tonight's best fishing window" loading="lazy"></span>
+            <span class="phone-name">Fishing Bucket</span>
+            <span class="phone-line">When and where to fish tonight.</span>
           </a></li>
-          <li><a class="card" href="https://kakwak123.github.io/gawanggak-docs/">
-            <span class="card-tag">Android · AI</span>
-            <h3>SingK</h3>
-            <p>Sing a song and an AI places you on an eight-tier scale and tells you which singer your voice sounds like. Android first, then iOS.</p>
-            <span class="card-link">Read the roadmap <span aria-hidden="true">→</span></span>
+          <li><a class="phone-card" href="https://kakwak123.github.io/gawanggak-docs/">
+            <span class="phone"><img src="img/work/singk.webp" width="600" height="1298" alt="SingK results screen with a tier and a voice radar chart" loading="lazy"></span>
+            <span class="phone-name">SingK</span>
+            <span class="phone-line">AI scores your singing.</span>
           </a></li>
-          <li><div class="card card-static">
-            <span class="card-tag">iOS · Founder</span>
-            <h3>PopOut</h3>
-            <p>A second-hand marketplace for Melbourne with suburb-first search and messages in your own language. Live on the App Store.</p>
-          </div></li>
-          <li><a class="card" href="https://github.com/kakwak123/Melbourne-Cup-Predict-ML-Horse-Number">
-            <span class="card-tag">Python · ML</span>
-            <h3>Melbourne Cup model</h3>
-            <p>A Plackett-Luce model of each runner's top-three chance, tested against the Betfair market. The market still wins, and the write-up says so.</p>
-            <span class="card-link">View on GitHub <span aria-hidden="true">→</span></span>
-          </a></li>
-          <li><a class="card" href="https://github.com/kakwak123/undervalued-house-finder">
-            <span class="card-tag">Python · ML</span>
-            <h3>Undervalued house finder</h3>
-            <p>Scores Melbourne listings against a gradient-boosted fair-price estimate and tracks failed auctions.</p>
-            <span class="card-link">View on GitHub <span aria-hidden="true">→</span></span>
-          </a></li>
-          <li><a class="card" href="https://github.com/kakwak123/elemental-tower-defence">
-            <span class="card-tag">C# · Unity</span>
-            <h3>Elemental Tower Defence</h3>
-            <p>A wizard and tower-defence hybrid built in Unity with a university team.</p>
-            <span class="card-link">View on GitHub <span aria-hidden="true">→</span></span>
+          <li><a class="phone-card" href="https://kakwak123.github.io/apps/">
+            <span class="phone"><img src="img/work/tile.webp" width="600" height="1298" alt="Tile Floor Designer showing a bathroom before and after new tiles" loading="lazy"></span>
+            <span class="phone-name">Tile Floor Designer</span>
+            <span class="phone-line">See tiles on your walls first.</span>
           </a></li>
         </ul>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section class="section" id="skills" aria-labelledby="skills-title">
+    <!-- More projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="skills-title">The tools I use every week.</h2>
-        </div>
-        <div class="stack">
-          <div class="stack-group">
-            <h3>Cloud and infrastructure</h3>
-            <ul class="chips">
-              <li class="chip chip-text">AWS</li>
-              <li class="chip"><img src="img/icons/azure.svg" alt="" width="18" height="18">Azure</li>
-              <li class="chip"><img src="img/icons/kubernetes.svg" alt="" width="18" height="18">Kubernetes</li>
-              <li class="chip"><img src="img/icons/helm.svg" alt="" width="18" height="18">Helm</li>
-              <li class="chip"><img src="img/icons/terraform.svg" alt="" width="18" height="18">Terraform</li>
-              <li class="chip"><img src="img/icons/docker.svg" alt="" width="18" height="18">Docker</li>
-              <li class="chip"><img src="img/icons/kafka.svg" alt="" width="18" height="18">Kafka</li>
-            </ul>
-          </div>
-          <div class="stack-group">
-            <h3>Delivery and security</h3>
-            <ul class="chips">
-              <li class="chip"><img src="img/icons/jenkins.svg" alt="" width="18" height="18">Jenkins</li>
-              <li class="chip chip-text">Harness</li>
-              <li class="chip"><img src="img/icons/githubactions.svg" alt="" width="18" height="18">GitHub Actions</li>
-              <li class="chip"><img src="img/icons/vault.svg" alt="" width="18" height="18">Vault</li>
-              <li class="chip"><img src="img/icons/sonarqube.svg" alt="" width="18" height="18">SonarQube</li>
-              <li class="chip"><img src="img/icons/snyk.svg" alt="" width="18" height="18">Snyk</li>
-            </ul>
-          </div>
-          <div class="stack-group">
-            <h3>Observability</h3>
-            <ul class="chips">
-              <li class="chip"><img src="img/icons/splunk.svg" alt="" width="18" height="18">Splunk</li>
-              <li class="chip"><img src="img/icons/opensearch.svg" alt="" width="18" height="18">OpenSearch</li>
-              <li class="chip chip-text">AppDynamics</li>
-            </ul>
-          </div>
-          <div class="stack-group">
-            <h3>Code</h3>
-            <ul class="chips">
-              <li class="chip"><img src="img/icons/python.svg" alt="" width="18" height="18">Python</li>
-              <li class="chip"><img src="img/icons/java.svg" alt="" width="18" height="18">Java</li>
-              <li class="chip"><img src="img/icons/spring.svg" alt="" width="18" height="18">Spring Boot</li>
-              <li class="chip"><img src="img/icons/typescript.svg" alt="" width="18" height="18">TypeScript</li>
-              <li class="chip"><img src="img/icons/react.svg" alt="" width="18" height="18">React</li>
-            </ul>
-          </div>
-          <div class="stack-group">
-            <h3>Machine learning</h3>
-            <ul class="chips">
-              <li class="chip"><img src="img/icons/pytorch.svg" alt="" width="18" height="18">PyTorch</li>
-              <li class="chip"><img src="img/icons/tensorflow.svg" alt="" width="18" height="18">TensorFlow</li>
-              <li class="chip"><img src="img/icons/huggingface.svg" alt="" width="18" height="18">Transformers</li>
-              <li class="chip chip-text">RAG</li>
-              <li class="chip chip-text">LoRA</li>
-            </ul>
-          </div>
-          <div class="stack-group">
-            <h3>Languages I speak</h3>
-            <ul class="chips">
-              <li class="chip chip-text">English · native</li>
-              <li class="chip chip-text">Korean · native</li>
-              <li class="chip chip-text">Japanese · professional</li>
-            </ul>
-          </div>
-        </div>
+        <h2 id="projects-title">More projects</h2>
+        <ul class="minis">
+          <li><div class="mini mini-static"><span class="mini-tag">iOS</span><h3>PopOut</h3><p>Melbourne second-hand market.</p></div></li>
+          <li><a class="mini" href="https://github.com/kakwak123/Melbourne-Cup-Predict-ML-Horse-Number"><span class="mini-tag">ML</span><h3>Melbourne Cup model</h3><p>Race odds vs Betfair.</p><span class="mini-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="mini" href="https://github.com/kakwak123/undervalued-house-finder"><span class="mini-tag">ML</span><h3>House finder</h3><p>Spots underpriced listings.</p><span class="mini-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="mini" href="https://github.com/kakwak123/elemental-tower-defence"><span class="mini-tag">Unity</span><h3>Tower Defence</h3><p>A wizard defence game.</p><span class="mini-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Toolkit</h2>
+        <ul class="tools">
+          <li><span class="tool-word">AWS</span>AWS</li>
+          <li><img src="img/icons/azure.svg" alt="" width="44" height="44">Azure</li>
+          <li><img src="img/icons/kubernetes.svg" alt="" width="44" height="44">Kubernetes</li>
+          <li><img src="img/icons/terraform.svg" alt="" width="44" height="44">Terraform</li>
+          <li><img src="img/icons/docker.svg" alt="" width="44" height="44">Docker</li>
+          <li><img src="img/icons/helm.svg" alt="" width="44" height="44">Helm</li>
+          <li><img src="img/icons/jenkins.svg" alt="" width="44" height="44">Jenkins</li>
+          <li><img src="img/icons/githubactions.svg" alt="" width="44" height="44">GitHub Actions</li>
+          <li><img src="img/icons/vault.svg" alt="" width="44" height="44">Vault</li>
+          <li><img src="img/icons/kafka.svg" alt="" width="44" height="44">Kafka</li>
+          <li><img src="img/icons/splunk.svg" alt="" width="44" height="44">Splunk</li>
+          <li><img src="img/icons/python.svg" alt="" width="44" height="44">Python</li>
+          <li><img src="img/icons/java.svg" alt="" width="44" height="44">Java</li>
+          <li><img src="img/icons/typescript.svg" alt="" width="44" height="44">TypeScript</li>
+          <li><img src="img/icons/react.svg" alt="" width="44" height="44">React</li>
+          <li><img src="img/icons/pytorch.svg" alt="" width="44" height="44">PyTorch</li>
+        </ul>
       </div>
     </section>
 
     <!-- Education -->
-    <section class="section section-alt" id="education" aria-labelledby="edu-title">
+    <section class="section" id="education" aria-labelledby="edu-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="edu-title">Two degrees from the University of Melbourne.</h2>
-        </div>
+        <h2 id="edu-title">Education</h2>
         <div class="edu-grid">
           <article class="edu">
-            <img class="edu-logo" src="img/unimelb-logo.png" width="44" height="44" alt="" loading="lazy">
-            <p class="edu-when">2023 – 2026 · H2B</p>
-            <h3>Master of Engineering, Software (AI)</h3>
-            <p>Machine learning, deep learning, NLP (Transformers, RAG, LoRA), reinforcement learning and AI planning.</p>
-            <ul class="edu-points">
-              <li><strong>Capstone:</strong> architect and lead DevOps engineer in a 10-person team building an AI-assisted PII redaction workbench for the Coroners Court of Victoria.</li>
-              <li><strong>NLP project:</strong> a climate-claim fact-checker with BM25 retrieval and Transformer classifiers in PyTorch.</li>
-            </ul>
+            <img class="edu-logo" src="img/unimelb-logo.png" width="56" height="56" alt="" loading="lazy">
+            <h3>Master of Engineering, AI</h3>
+            <p>University of Melbourne · 2023 – 2026 · H2B</p>
           </article>
           <article class="edu">
-            <img class="edu-logo" src="img/unimelb-logo.png" width="44" height="44" alt="" loading="lazy">
-            <p class="edu-when">2019 – 2022 · H2A</p>
-            <h3>Bachelor of Science, Computer Science</h3>
-            <p>Computer science fundamentals, software development and data work in SQL and Python, finished while working at NAB.</p>
-          </article>
-          <article class="edu edu-certs">
-            <h3>Certifications</h3>
-            <ul class="certs">
-              <li><span>Certified Kubernetes Administrator (CKA)</span><span class="muted">The Linux Foundation · issued Jul 2024</span></li>
-              <li><span>AWS Solutions Architect, Associate</span><span class="muted">Amazon Web Services · Jan 2023 – Jan 2026</span></li>
-              <li><span>AWS Cloud Practitioner</span><span class="muted">Amazon Web Services · issued Jan 2022</span></li>
-            </ul>
-            <h3 class="mt">Volunteering</h3>
-            <p>Lead web developer for Melwest Church, 2023 – 2025: Azure hosting, DNS and SSL for two church websites.</p>
+            <img class="edu-logo" src="img/unimelb-logo.png" width="56" height="56" alt="" loading="lazy">
+            <h3>BSc, Computer Science</h3>
+            <p>University of Melbourne · 2019 – 2022 · H2A</p>
           </article>
         </div>
+        <ul class="badges" aria-label="Certifications and languages">
+          <li><strong>CKA</strong> Kubernetes Administrator · 2024</li>
+          <li><strong>AWS</strong> Solutions Architect · 2023 – 2026</li>
+          <li><strong>AWS</strong> Cloud Practitioner · 2022</li>
+          <li><strong>Languages</strong> English · Korean · Japanese</li>
+        </ul>
       </div>
     </section>
 
     <!-- Contact -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact-grid">
-        <div>
-          <p class="kicker kicker-light">Contact</p>
-          <h2 id="contact-title">Talk to me about platform engineering.</h2>
-          <p class="contact-note">Payments, cloud landing zones, CI/CD at scale, or putting AI to work on a platform team. Email is the fastest way to reach me.</p>
-        </div>
+      <div class="wrap">
+        <h2 id="contact-title">Let's talk.</h2>
         <ul class="contact-links">
           <li><a href="mailto:kakwak123@gmail.com"><span class="cl-label">Email</span><span class="cl-value">kakwak123@gmail.com</span><span aria-hidden="true">→</span></a></li>
           <li><a href="https://www.linkedin.com/in/john-minseok-kim-2000"><span class="cl-label">LinkedIn</span><span class="cl-value">john-minseok-kim-2000</span><span aria-hidden="true">→</span></a></li>
@@ -292,13 +213,13 @@
       </div>
       <footer class="wrap">
         <div class="footer">
-          <span>© <span id="year">2026</span> John Minseok Kim · Melbourne, Australia</span>
+          <span>© <span id="year">2026</span> John Minseok Kim · Melbourne</span>
           <a href="#top">Back to top ↑</a>
         </div>
       </footer>
     </section>
   </main>
 
-  <script src="script.js?v=2026-12-15"></script>
+  <script src="script.js?v=2026-12-15b"></script>
 </body>
 </html>
